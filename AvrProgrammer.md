@@ -13,6 +13,7 @@ use voltage level converters if you use different voltages on serial (bluetooth)
 ### SPI for ISP programming ###
 
 connect signals:
+
 |  **avrprog** | **programmed device** |
 |:-------------|:----------------------|
 |  MOSI        | MISO                  |
@@ -20,6 +21,7 @@ connect signals:
 |  SCK         | SCK                   |
 |  PORTB2      | RESET                 |
 
-![http://wiki.avrprog.googlecode.com/git/avrprog-schematic.png](http://wiki.avrprog.googlecode.com/git/avrprog-schematic.png)
-
-![http://wiki.avrprog.googlecode.com/git-history/master/avrprog-photo3.jpg](http://wiki.avrprog.googlecode.com/git-history/master/avrprog-photo3.jpg) ![http://wiki.avrprog.googlecode.com/git-history/master/avrprog-photo1.jpg](http://wiki.avrprog.googlecode.com/git-history/master/avrprog-photo1.jpg)
+[[https://github.com/pavelrevak/avrprog/blob/master/avrprog-schematic.png|alt=schematic]]
+[[https://github.com/pavelrevak/avrprog/blob/master/avrprog-bt1.jpg]]
+[[https://github.com/pavelrevak/avrprog/blob/master/avrprog-bt2.jpg]]
+[[https://github.com/pavelrevak/avrprog/blob/master/avrprog-bt3.jpg]]
